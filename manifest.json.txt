@@ -1,0 +1,11 @@
+{
+  "name": "HT Calculator",
+  "short_name": "HT Calc",
+  "description": "Scientific Calculator by Hoang Tech",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "orientation": "portrait"
+}
